@@ -1,0 +1,17 @@
+{
+  "WORKER_181": {
+    "endpoint": "10.28.89.18"
+  },
+  "WORKER_182": {
+    "endpoint": "10.28.89.28"
+  },
+  "WORKER_183": {
+    "endpoint": "10.28.89.17"
+  },
+  "WORKER_184": {
+    "endpoint": "10.28.89.16"
+  },
+  "WORKER_185": {
+    "endpoint": "10.28.89.88"
+  }
+}
