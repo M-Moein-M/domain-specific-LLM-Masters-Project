@@ -8,7 +8,6 @@ This project presents a comprehensive pipeline for adapting Large Language Model
 
 - [Introduction](#introduction)
 - [Project Structure](#project-structure)
-- [Pipeline Overview](#pipeline-overview)
 - [Modules](#modules)
   - [Data Processing](#data-processing)
   - [Text Chunking](#text-chunking)
@@ -17,9 +16,6 @@ This project presents a comprehensive pipeline for adapting Large Language Model
   - [Batch Inference](#batch-inference)
   - [Model Training](#model-training)
 - [Technical Requirements](#technical-requirements)
-- [Usage](#usage)
-- [Citation](#citation)
-- [License](#license)
 
 ## Introduction
 
